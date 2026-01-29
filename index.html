@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Noto+Sans+Lao:wght@100..900&display=swap" rel="stylesheet">
+    <title>Index</title>
+</head>
+<body>
+    
+    <div class="high-score-board">
+    <h3 id="bestScoreDisplay">🏆 Best Pilot: - | Score: 0</h3>
+    </div>
+
+    <h1>Galaxy war</h1>
+
+    <form id="nameForm">
+        <input type="text" id="playerNameInput" value="" placeholder="Enter your name">
+
+        <button id="startButton" class="start-button" type="button"> 
+        Start Play Game
+        </button>
+
+    </form>
+    <div class="box">
+        <div>
+        <label for="fcl1Input">ກຳນົດສີ 1</label>
+        <input type="color" id="fcl1Input" value="#FF0000"
+            onchange="updateStateFromUI()">
+        </div>
+        <div>
+        <label for="fcl2Input">ກຳນົດສີ 2</label>
+        <input type="color" id="fcl2Input" value="#FFFFFF"
+            onchange="updateStateFromUI()">
+        </div>
+    </div>
+    
+    <h4 id="displayName">Name Player</h4>
+    <canvas id="menuShipCanvas" width="400" height="400"></canvas>
+    <script src="script_index.js"></script>
+    <script src="script_pcp.js"></script>
+
+    <a href="howtoplay.html" class="htp">How to Play<br>ວິທີເລ່ນ =></a>
+    <div class="version">Version 1.0</div>
+
+    <div class="credits">
+        <p>ໂປຣເຈັກຈົບເທີມ1 ປີ2 ຂອງນັກສືກສາຫ້ອງ 2CW3</p>
+        <p>=> ສອນໂດຍ ອຈ ປອ ລັດສະໝີ ຈິດຕະວົງ</p>
+        <p>=> ສ້າງໂດຍ ນັກສຶກສາ</p>
+            <ul>ທ ພຸດທະພີນ ສົມສາຍ 2CW3</ul>
+            <ul>ນ ຈິນດາວັນ ພົມມະຈັນ 2CW3</ul>
+            <ul>ນ ຄຳແພງ ໄຊສົມເພັດ  2CW3</ul>
+    </div>
+
+</body>
+</html>

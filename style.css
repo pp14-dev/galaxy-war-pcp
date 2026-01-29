@@ -1,0 +1,207 @@
+html, body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+@keyframes scroll-bg {
+    from {
+        background-position: center 100%;
+    }
+    to {
+        background-position: center 0%;
+    }
+}
+
+body {
+    background-image: url('images/bg.png'); 
+    background-size: cover; 
+    background-repeat: repeat-y;
+    background-position: center;
+    background-attachment: fixed;
+    
+    font-family: 'Noto Sans Lao', sans-serif;
+    overflow: hidden;
+    
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center;
+    position: relative; 
+    
+    animation: scroll-bg 30s linear infinite; 
+}
+
+
+h1 {
+    text-align: center;
+    padding: 0px;
+    margin: 0px;
+    font-size: 180px;
+    font-family: "Jersey 10", sans-serif;
+    color: white;
+    background: linear-gradient(to bottom, #ffffff 30%, #ff0000 55%, #1a009b 80%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0px 5px 10px #00ffea);
+}
+
+h3 {
+    color: rgb(255, 0, 0);
+    background-color: rgba(0, 0, 0, 0.7);
+    font-size: 40px;
+    font-weight: bold;
+    margin: 10px;
+    font-family: "Jersey 10", "Noto Sans Lao", sans-serif;
+}
+
+h4 {
+    color: white;
+    background-color: rgb(0, 0, 0, 0.7);
+    font-size: 30px;
+    font-weight: bold;
+    margin: 20px;
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 2px 8px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 50px;
+}
+
+input[type="text"] {
+    width: 300px;
+    height: 50px;
+    font-size: 30px;
+    border-radius: 5px;
+    border: none;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    padding-left: 10px;
+    font-family: 'Noto Sans Lao', sans-serif;
+}
+
+.start-button {
+    margin-top: 40px;
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer; 
+    background-color: transparent; 
+    color: white;
+    border: 1px solid white; 
+    border-radius: 5px; 
+    transition: background-color 0.5s; 
+    text-decoration: none;
+}
+.start-button:hover {
+    background-color: white; 
+    color: black; 
+}
+
+
+.box{
+    color: #ffffff;
+    font-size: 18px;
+    border: 3px solid white;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: rgba(30, 30, 30, 0.4);
+    z-index: 100;
+    position: fixed;
+    right: 30%;
+    top: 75%;
+}
+input[type="color"]{
+    cursor: pointer; 
+}
+
+.menu{
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.version{
+    position: absolute;
+    bottom: 5px;
+    right: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.credits{
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: bold;
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+    border: 2px solid white;
+}
+
+.htp{
+    position: absolute;
+    bottom: 80px;
+    right: 10px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: start;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.5s; 
+}
+.htp:hover{
+    background-color: white;
+    color: black;
+}
+
+.back{
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.5s; 
+}
+.back:hover{
+    background-color: white;
+    color: black;
+}
+
+video{
+    border: solid 3px white;
+    border-radius: 10px;
+}
+
+#menuShipCanvas {
+    width: 150px; 
+    height: 150px;
+    margin-top: 30px; 
+    background-color: transparent; 
+}

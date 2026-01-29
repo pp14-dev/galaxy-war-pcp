@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCP-001</title>
+</head>
+<style>
+        body {
+            display: flex;  
+            justify-content: center;   
+            align-items: center;  
+            min-height: 100vh;
+            margin: 0; 
+        }
+</style>
+<body>
+    <canvas 
+        id="pcp001" 
+        width="400" 
+        height="400" 
+        style="border: 3px solid black; background-color: lightgray;">
+    </canvas>
+
+    <script>
+
+        var canvas = document.getElementById("pcp001");
+        var ctx = canvas .getContext("2d");
+
+        
+        //ເສັ້ນແນະນຳ(Guide line)
+        ctx.beginPath();
+        ctx.moveTo(200,0);
+        ctx.lineTo(200,400);
+        ctx.moveTo(0,200);
+        ctx.lineTo(400,200);
+        ctx.lineWidth = 1;
+        ctx.strokeStyle = "black";
+        ctx.stroke();
+        
+
+        /*
+        //ໄອເທມພິເສດ
+        ctx.save();
+        ctx.shadowBlur = 15;
+        ctx.shadowColor = "#33cc33";
+        ctx.beginPath();
+        ctx.arc(200, 200, 15, 0, Math.PI * 2);
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = "#33cc33";
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.arc(200, 200, 10, 0, Math.PI * 2);
+        ctx.fillStyle = "white";
+        ctx.fill();
+        ctx.restore();
+        */
+
+        /*
+        //ສັດຕູທຳມະດາ
+        ctx.save();
+        ctx.shadowBlur = 20;
+        ctx.shadowColor = "#FF1515";
+        //ctx.shadowColor = "#00ffff";
+        //ສ່ວນໂຕ
+        ctx.beginPath();
+        ctx.arc(200, 200, 100, 0, Math.PI * 2);
+        ctx.lineWidth = 5;
+        ctx.strokeStyle = "#FF1515";
+        //ctx.strokeStyle = "#00ffff";
+        ctx.stroke();
+        ctx.fillStyle = "#202020";
+        ctx.fill();
+        //ລູກຕາ
+        ctx.beginPath();
+        ctx.ellipse(200, 200, 80, 40, 0, 0, Math.PI * 1);
+        ctx.fillStyle = "white";
+        ctx.fill();
+        //ມ່ານຕາ
+        ctx.beginPath();
+        ctx.arc(200, 200, 20, 0, Math.PI * 1);
+        ctx.fillStyle = "black";
+        ctx.fill();
+        ctx.restore();
+        */
+
+        /*
+        //ບອທ
+        //ໂຫມດປົກກະຕິ
+        ctx.save();
+        ctx.shadowBlur = 20; 
+        ctx.shadowColor = "orange";
+        ctx.beginPath(); 
+        ctx.arc(200, 200, 150, 0, Math.PI*2); 
+        ctx.lineWidth = 5; 
+        ctx.strokeStyle = "orange"; 
+        ctx.stroke();
+        ctx.fillStyle = "#202020"; 
+        ctx.fill();
+        ctx.beginPath();
+        ctx.moveTo(190, 230);
+        ctx.lineTo(80, 140);
+        ctx.bezierCurveTo(70, 170, 80, 230, 190, 230);
+        ctx.closePath();
+        ctx.lineWidth = 5; 
+        ctx.strokeStyle = "orange"; 
+        ctx.stroke();
+        ctx.fillStyle = "#FFFFFF"; 
+        ctx.fill();
+        ctx.beginPath();
+        ctx.moveTo(210, 230);
+        ctx.lineTo(320, 140);
+        ctx.bezierCurveTo(330, 170, 320, 230, 210, 230);
+        ctx.closePath();
+        ctx.lineWidth = 5; 
+        ctx.strokeStyle = "orange"; 
+        ctx.stroke();
+        ctx.fillStyle = "#FFFFFF"; 
+        ctx.fill();
+        ctx.beginPath();
+        ctx.moveTo(75, 220);
+        ctx.bezierCurveTo(140, 350, 260, 350, 325, 220);
+        ctx.bezierCurveTo(220, 280, 180, 280, 75, 220);
+        ctx.closePath();
+        ctx.lineWidth = 5; 
+        ctx.strokeStyle = "orange"; 
+        ctx.stroke();
+        ctx.fillStyle = "#FFFFFF"; 
+        ctx.fill();   
+        ctx.restore();
+
+        /*
+       //ໂຫມດໂກດ
+        ctx.save();
+        ctx.shadowBlur = 20; 
+        ctx.shadowColor = "red";
+        ctx.beginPath(); 
+        ctx.arc(200, 200, 150, 0, Math.PI*2); 
+        ctx.lineWidth = 5; 
+        ctx.strokeStyle = "red"; 
+        ctx.stroke();
+        ctx.fillStyle = "#202020"; 
+        ctx.fill();
+        ctx.beginPath();
+        ctx.moveTo(190, 230);
+        ctx.lineTo(80, 140);
+        ctx.bezierCurveTo(70, 170, 80, 230, 190, 230);
+        ctx.closePath();
+        ctx.lineWidth = 5; 
+        ctx.strokeStyle = "red"; 
+        ctx.stroke();
+        ctx.fillStyle = "#FFFFFF"; 
+        ctx.fill();
+        ctx.beginPath();
+        ctx.moveTo(210, 230);
+        ctx.lineTo(320, 140);
+        ctx.bezierCurveTo(330, 170, 320, 230, 210, 230);
+        ctx.closePath();
+        ctx.lineWidth = 5; 
+        ctx.strokeStyle = "red"; 
+        ctx.stroke();
+        ctx.fillStyle = "#FFFFFF"; 
+        ctx.fill();
+        ctx.beginPath();
+        ctx.moveTo(75, 220);
+        ctx.bezierCurveTo(100, 350, 300, 350, 325, 220);
+        ctx.bezierCurveTo(220, 250, 180, 250, 75, 220);
+        ctx.closePath();
+        ctx.lineWidth = 5; 
+        ctx.strokeStyle = "red"; 
+        ctx.stroke();
+        ctx.fillStyle = "#FFFFFF"; 
+        ctx.fill();   
+        ctx.beginPath();
+        ctx.moveTo(230, 120);
+        ctx.quadraticCurveTo(250, 90, 260, 120);
+        ctx.moveTo(270, 100);
+        ctx.quadraticCurveTo(250, 90, 260, 70);
+        ctx.moveTo(240, 70);
+        ctx.quadraticCurveTo(250, 90, 220, 100);
+        ctx.lineWidth = 5; 
+        ctx.strokeStyle = "red"; 
+        ctx.stroke();
+        ctx.restore();
+        */
+
+        /*
+        ctx.save();
+        ctx.shadowBlur = 20;
+        ctx.shadowColor = "red";
+        ctx.beginPath();
+        ctx.arc(200, 200, 50, 0, Math.PI * 2);
+        
+        ctx.fillStyle = "#FF0000FF";
+        ctx.fill();
+        ctx.restore();
+        */
+
+        /*
+        //ກະສຸນ
+        ctx.save();
+        ctx.shadowBlur = 15;        
+        ctx.shadowColor = "red";
+        ctx.translate(200, 180); 
+        ctx.scale(1, 3); 
+        ctx.beginPath();
+        ctx.arc(0, 0, 10, 0, 2 * Math.PI);
+        ctx.fillStyle = "red";
+        ctx.fill();
+        ctx.restore();
+        */
+
+        /*
+        //ຜູ້ເລ່ນ
+        ctx.beginPath();
+        ctx.moveTo(190,300);
+        ctx.lineTo(195,320);
+        ctx.lineTo(185,310);
+        ctx.lineTo(185,330);
+        ctx.lineTo(175,320);
+        ctx.lineTo(165,340);
+        ctx.lineTo(165,320);
+        ctx.lineTo(155,330);
+        ctx.lineTo(165,300);
+        ctx.closePath();
+        ctx.fillStyle = 'orange';
+        ctx.fill();
+        ctx.beginPath();
+        ctx.moveTo(210,300);
+        ctx.lineTo(200,330);
+        ctx.lineTo(210,320);
+        ctx.lineTo(210,340);
+        ctx.lineTo(220,320);
+        ctx.lineTo(225,350);
+        ctx.lineTo(230,325);
+        ctx.lineTo(240,335);
+        ctx.lineTo(235,300);
+        ctx.closePath();
+        ctx.fillStyle = 'orange';
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.moveTo(190,280);
+        ctx.lineTo(190,300);
+        ctx.lineTo(165,300);
+        ctx.lineTo(165,260);
+        ctx.lineTo(75,260);
+        ctx.lineTo(200,120);
+        ctx.lineTo(325,260);
+        ctx.lineTo(235,260);
+        ctx.lineTo(235,300);
+        ctx.lineTo(210,300);
+        ctx.lineTo(210,280);
+        ctx.closePath();
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = "black";
+        ctx.stroke();
+        ctx.fillStyle = "gray";
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.moveTo(90,290);
+        ctx.lineTo(200,150);
+        ctx.lineTo(310,290);
+        ctx.closePath();
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = "black";
+        ctx.stroke();
+        ctx.fillStyle = "white";
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.moveTo(130,270);
+        ctx.lineTo(200,70);
+        ctx.lineTo(270,270);
+        ctx.closePath();
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = "black";
+        ctx.stroke();
+        ctx.fillStyle = "red";
+        ctx.fill();
+
+        ctx.save();
+        ctx.translate(200, 200); 
+        ctx.scale(1, 1.5); 
+        ctx.beginPath();
+        ctx.arc(0, 0, 30, 0, 2 * Math.PI);
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = "black";
+        ctx.stroke();
+        ctx.fillStyle = '#5ce1e6';
+        ctx.fill();
+        ctx.restore();
+
+        ctx.save();
+        ctx.translate(210, 190); 
+        ctx.scale(1, 2); 
+        ctx.beginPath();
+        ctx.arc(0, 0, 8, 0, 2 * Math.PI);
+        ctx.fillStyle = '#FFFFFFFF';
+        ctx.fill();
+        ctx.restore();
+        */
+        
+
+    </script>
+    
+</body>
+</html>
